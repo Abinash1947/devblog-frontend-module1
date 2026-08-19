@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevBlog - Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar"><a class="logo" href="index.html">DevBlog</a><div class="nav-links"><a href="index.html">Home</a><a href="login.html">Login</a></div></nav>
+  <main class="auth-wrap">
+    <div class="form-card">
+      <span class="badge">Get Started</span>
+      <h1>Create Account</h1>
+      <p class="muted">Join DevBlog and publish your ideas.</p>
+      <form id="registerForm">
+        <label>Full Name</label>
+        <input id="regName" type="text" placeholder="Your name" required>
+        <label>Email</label>
+        <input id="regEmail" type="email" placeholder="you@example.com" required>
+        <label>Password</label>
+        <input id="regPassword" type="password" placeholder="Create a password" required>
+        <label>Confirm Password</label>
+        <input id="regConfirm" type="password" placeholder="Repeat password" required>
+        <button class="btn full" type="submit">Register</button>
+      </form>
+      <p id="registerMessage" class="message"></p>
+    </div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
